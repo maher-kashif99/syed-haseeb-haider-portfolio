@@ -1,0 +1,173 @@
+{
+  "profile": {
+    "name": "Syed Haseeb Haider",
+    "role": "UGC Creator \u00b7 CGI Artist \u00b7 Motion Designer",
+    "tagline": "Scroll-stopping product films, CGI visuals and ad creatives that turn viewers into buyers.",
+    "location": "Pakistan \u00b7 Working Worldwide",
+    "email": "hello@example.com",
+    "availability": "Available for new projects",
+    "experienceYears": "4+",
+    "projectsDone": "120+",
+    "brandsServed": "40+",
+    "viewsGenerated": "10M+"
+  },
+  "skills": [
+    "UGC Video Creation",
+    "Product CGI & 3D Rendering",
+    "Motion Design",
+    "Blender",
+    "Unity Game Environments",
+    "Meta Ads Creatives",
+    "Video Editing",
+    "Brand Storytelling",
+    "Product Photography Direction",
+    "AI Video Workflows",
+    "Color Grading",
+    "Sound Design"
+  ],
+  "services": [
+    {
+      "title": "UGC Ad Creatives",
+      "desc": "Native, authentic short-form ads for TikTok, Reels and Meta \u2014 hooks, demos, testimonials and unboxings built to convert.",
+      "price": "From $150 / video"
+    },
+    {
+      "title": "Product CGI Films",
+      "desc": "Photoreal 3D product films in Blender \u2014 exploded views, liquid simulations, studio lighting and cinematic camera moves.",
+      "price": "From $400 / film"
+    },
+    {
+      "title": "Motion Design",
+      "desc": "Logo animation, kinetic type, animated explainers and social loops with a premium finish.",
+      "price": "From $200 / project"
+    },
+    {
+      "title": "Game Environments",
+      "desc": "Real-time Unity environments, level art and cinematic environment fly-throughs for games and virtual production.",
+      "price": "Custom quote"
+    },
+    {
+      "title": "Meta Ads Creative Packs",
+      "desc": "Full-funnel creative sets \u2014 multiple hooks, angles and formats tested for performance marketing.",
+      "price": "From $600 / pack"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "AI Cinematic Scene",
+      "category": "CGI Film",
+      "format": "9:16",
+      "video": "videos/demo-01.mp4",
+      "poster": "images/demo-01.jpg",
+      "desc": "Cinematic AI-assisted character scene with dramatic lighting."
+    },
+    {
+      "id": 2,
+      "title": "Product CGI Showcase",
+      "category": "Product CGI",
+      "format": "9:16",
+      "video": "videos/demo-02.mp4",
+      "poster": "images/demo-02.jpg",
+      "desc": "Demo reel placeholder \u2014 replace with a real product render."
+    },
+    {
+      "id": 3,
+      "title": "Motion Design Reel",
+      "category": "Motion Design",
+      "format": "9:16",
+      "video": "videos/demo-03.mp4",
+      "poster": "images/demo-03.jpg",
+      "desc": "Demo reel placeholder \u2014 kinetic type and logo animation."
+    },
+    {
+      "id": 4,
+      "title": "Unity Game Environment",
+      "category": "Game Environment",
+      "format": "9:16",
+      "video": "videos/demo-04.mp4",
+      "poster": "images/demo-04.jpg",
+      "desc": "Demo reel placeholder \u2014 real-time environment fly-through."
+    },
+    {
+      "id": 5,
+      "title": "Meta Ads Creative",
+      "category": "UGC Ads",
+      "format": "9:16",
+      "video": "videos/demo-05.mp4",
+      "poster": "images/demo-05.jpg",
+      "desc": "Demo reel placeholder \u2014 performance ad creative."
+    },
+    {
+      "id": 6,
+      "title": "Brand Film",
+      "category": "Brand Video",
+      "format": "9:16",
+      "video": "videos/demo-06.mp4",
+      "poster": "images/demo-06.jpg",
+      "desc": "Demo reel placeholder \u2014 cinematic brand storytelling."
+    }
+  ],
+  "experience": [
+    {
+      "period": "2024 \u2014 Present",
+      "role": "UGC Creator & CGI Artist",
+      "company": "Freelance / Remote",
+      "desc": "Creating UGC ads, product CGI films and Meta ad creatives for DTC brands worldwide."
+    },
+    {
+      "period": "2023 \u2014 2024",
+      "role": "Motion Designer",
+      "company": "Creative Studio",
+      "desc": "Motion graphics, brand films and social content for retail and tech clients."
+    },
+    {
+      "period": "2022 \u2014 2023",
+      "role": "3D Artist \u2014 Blender & Unity",
+      "company": "Game / Interactive Projects",
+      "desc": "Game environments, real-time scenes and product visualization."
+    },
+    {
+      "period": "2021 \u2014 2022",
+      "role": "Video Editor",
+      "company": "Content Production",
+      "desc": "Short-form editing, color grading and sound design for social media."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How fast can you deliver a UGC video?",
+      "a": "Standard turnaround is 3\u20135 working days after receiving the product and brief. Rush delivery is available on request."
+    },
+    {
+      "q": "Do you provide raw files and usage rights?",
+      "a": "Yes. Paid usage rights for ads are included for the agreed period, and raw files can be added to any package."
+    },
+    {
+      "q": "Can you work with our brand guidelines?",
+      "a": "Absolutely \u2014 send your brand kit, references and do's & don'ts, and every creative will match your identity."
+    },
+    {
+      "q": "Do you offer revisions?",
+      "a": "Every package includes revision rounds so the final video matches your vision before delivery."
+    },
+    {
+      "q": "How do we start a project?",
+      "a": "Fill the contact form with your product, goals and timeline. You will get a reply with concepts, pricing and next steps within 24 hours."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Demo Client \u2014 DTC Brand",
+      "text": "The UGC creatives outperformed our previous ads within the first week. Fast, professional and full of ideas."
+    },
+    {
+      "name": "Demo Client \u2014 Tech Startup",
+      "text": "Product CGI film looked like a big-studio production. Communication was clear at every step."
+    },
+    {
+      "name": "Demo Client \u2014 Game Studio",
+      "text": "Environment work in Unity was delivered on time and optimized for real-time performance."
+    }
+  ]
+}
